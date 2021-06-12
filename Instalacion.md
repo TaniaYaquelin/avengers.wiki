@@ -1,6 +1,7 @@
-### PASOS para instalacion
-1.- xxxx
-2.- yyyy
-3.- wwww
+### **PASOS** 
+> 1. xxxx
+> 2. yyyy
+> 3. wwww
 
 luego `npm install`
+
